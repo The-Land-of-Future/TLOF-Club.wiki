@@ -61,7 +61,7 @@ These are (roughly) the Keys you can expect:
 
 The Number from the Name is distinct in each combined Section,SubSection and Side.
 Please note for this, that a Name without any Side is seen as differing from a Name with a Side, assuming that all other things stay the same.
-One example for this is e.g. `Section:CenterScreen;SubSection:Top;1`,`Section:CenterScreen;SubSection:Top;Side:Left;1` and `Section:CenterScreen;SubSection:Top;Side:Right;1`
+One example for these are tree different Fixtures: `Section:CenterScreen;SubSection:Top;1`,`Section:CenterScreen;SubSection:Top;Side:Left;1` and `Section:CenterScreen;SubSection:Top;Side:Right;1`
 
 # About each (new/custom) Fixture:
 All channel Values should be taken as roughly.

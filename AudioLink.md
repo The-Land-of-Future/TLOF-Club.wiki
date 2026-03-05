@@ -1,6 +1,6 @@
-# Lighting Panel In AudioLink Mode:
+# Lighting Panel In AudioLink Mode
 
-## Section & Side Specific Toggles:
+## Section & Side Specific Toggles
 To note: Yellow Toggles and Sliders are not supposed to sync! 
 Most of those Toggles and Sliders are affected by what you have selected in the Advanced Section.
 The Toggles will however affect the Lights.
@@ -11,12 +11,12 @@ Special Exceptions are:
 - For the Macros "Page 1" and "Page 2", since those only change the visuals of the Panel.
 - In the Advanced Section the Selection of Section and Sides
 
-## Macros:
+## Macros
 The main use for this is in Programming Macros.
 The first macro Page is preprogrammed Colour combinations (which can however be changed).
 The second macro Page is for your usage.
 
-### Programming Macros:
+### Programming Macros
 
 To Programm a Macro:
 1. Enable the ⁨⁨`Apply Manually`⁩⁩ mode.
@@ -32,7 +32,7 @@ In Apply Manually Mode, you queue up changes into an Action-Buffer.
 The changes inside the Action-Buffer can then be all applied at once, by pressing the ⁨⁨`Apply`⁩⁩ button or by going out of the ⁨⁨`Apply Manually`⁩⁩ mode.
 If you don't want your queued-up changes to play, when going out of the ⁨⁨`Apply Manually`⁩⁩ mode, you can hit ⁨⁨`Clear Apply`⁩⁩ (or save the queued-up changes to a macro). This will get rid of your queued-up changes.
 
-## A note about Intensity Sliders and Colours:
+## A note about Intensity Sliders and Colours
 
 Any changes to Sliders in the Intensity Panel and any Changes to Colours inside the Colour Grid will instantly be reflected inside the Club, regardless of the state of `Apply Manually`.
 This is because those parts don't go through the Action-Buffer.

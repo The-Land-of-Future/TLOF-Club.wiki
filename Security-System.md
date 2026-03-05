@@ -26,3 +26,12 @@ The Club Logo will replace the Main Logo in-front of the DJ-Booth inside the Clu
 2 Posters will replace the Posters inside the Main Club-Room and also inside the Club-Entrace.
 
 The 3rd Poster can only be seen inside the Club-Entrance.
+
+### Getting a code
+To get a Code for the Club you need to apply for one inside the support discord in the "code-requests" channel: https://discord.tlof.party
+
+### Managing a code
+To manage your existing Code you can use the Website: https://neoluma.tlof.party
+There you can queue-up changes of everything the code allows you to customize.
+
+When you are done adding changes you can Submit the Changes, which will automatically open up a ["Pull Request"](../../pulls) in this Repository for me to review.

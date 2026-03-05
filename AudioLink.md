@@ -36,3 +36,10 @@ If you don't want your queued-up changes to play, when going out of the ⁨⁨`A
 
 Any changes to Sliders in the Intensity Panel and any Changes to Colours inside the Colour Grid will instantly be reflected inside the Club, regardless of the state of `Apply Manually`.
 This is because those parts don't go through the Action-Buffer.
+
+For the Colour the reason it doesn't go through the Action-Buffer is a limitation of 19 bits per value inside the Action-Buffer.
+One Colour has however 24 bits of information (3*8 bits), which is too much.
+
+The Intensity Slider don't go through the Action-Buffer system, because it is too much of a hassle.
+Syncing Sliders is just annoying to get right and have it not be un-performant.
+The decision was made, that those sliders are just not important enough.

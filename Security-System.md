@@ -34,4 +34,4 @@ To get a Code for the Club you need to apply for one inside the support discord 
 To manage your existing Code you can use the Website: https://neoluma.tlof.party
 There you can queue-up changes of everything the code allows you to customize.
 
-When you are done adding changes you can Submit the Changes, which will automatically open up a ["Pull Request"](../../pulls) in this Repository for me to review.
+When you are done adding changes you can Submit the Changes, which will automatically open up a ["Pull Request"](../pulls) in this Repository for me to review.

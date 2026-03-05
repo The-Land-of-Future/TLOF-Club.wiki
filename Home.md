@@ -2,13 +2,13 @@ Welcome to the wiki of Club Neoluma!
 
 # General
 In the Club there are two main operating modes:
-- Controlling the lights inside the Game (see AudioLink Page)
-- Controlling the lights from outside the Game via DMX (see [DMX Page](https://github.com/The-Land-of-Future/TLOF-Club/wiki/DMX))
+- Controlling the lights inside the Game (see [AudioLink Page](../AudioLink))
+- Controlling the lights from outside the Game via DMX (see [DMX Page](../DMX))
 
 Additionally there is also a Security system (see Security System), which is worth looking into.
 
 # Screen Mappings
-And Finally if you want to do something fancy with the Screens inside the Club, you might want to look at [the Screen Mappings](https://github.com/The-Land-of-Future/TLOF-Club/tree/main/ScreenMappings).
+And Finally if you want to do something fancy with the Screens inside the Club, you might want to look at [the Screen Mappings](../../tree/main/ScreenMappings).
 Specifically there are three Mapping modes:
 
 ## Full

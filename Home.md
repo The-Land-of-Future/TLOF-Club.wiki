@@ -8,7 +8,7 @@ In the Club there are two main operating modes:
 Additionally there is also a Security system (see [Security System](./Security-System)), which is worth looking into.
 
 # Screen Mappings
-And Finally if you want to do something fancy with the Screens inside the Club, you might want to look at [the Screen Mappings](../../tree/main/ScreenMappings).
+And Finally if you want to do something fancy with the Screens inside the Club, you might want to look at [the Screen Mappings](../tree/main/ScreenMappings).
 Specifically there are three Mapping modes:
 
 ## Full

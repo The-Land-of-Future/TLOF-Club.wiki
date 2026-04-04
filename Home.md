@@ -1,4 +1,11 @@
 Welcome to the wiki of Club Neoluma!
+This is a Repo for a VRChat world.
+
+The main Link is this: https://vrchat.com/home/world/wrld_d3c63056-8295-432a-bb9d-a0f6319444b6/info
+
+There is however a Stable and Unstable Development version:
+- Stable Development: https://vrchat.com/home/world/wrld_41dfc5c5-212f-4249-85b0-97a5cc2f8cd6/info
+- Unstable Development: https://vrchat.com/home/world/wrld_e1548481-417c-4b2e-b2be-7e49ce669549/info
 
 # General
 In the Club there are two main operating modes:

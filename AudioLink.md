@@ -1,9 +1,9 @@
 # Lighting Panel In AudioLink Mode
 
 ## Section & Side Specific Toggles
-To note: Yellow Toggles and Sliders are not supposed to sync! 
+To note: Yellow Toggles and Sliders are not supposed to sync in the UI! 
 Most of those Toggles and Sliders are affected by what you have selected in the Advanced Section.
-The Toggles will however affect the Lights.
+The Toggles will however affect the Lights for everyone.
 
 Special Exceptions are:
 - the R,G and B Sliders and the "Set Value to Color" Toggle. The Colour Grid itself is synced, but the Sliders and Toggle isn't.

@@ -4,12 +4,13 @@ You are expected to figure that bit out yourself.
 # DMX Format
 
 For DMX in this Club the expected format is:
-- VRSL Gridnode
-- Horizontal/WideScreen Mode Enabled
-- Extended Universes/RGB Mode Enabled
-- GridNode should be at the very Bottom of the screen
+- [HNode](https://github.com/Happyrobot33/HNode/releases/latest)
+- in Binary Stage Flight mode
+- The HNode Output should be at the very Top of the screen
 
-<details><summary>Example Image for GridNode Positioning</summary>
+Internally the Output data is translated back to VRSL Data with https://github.com/Happyrobot33/MDMX-To-VRSL/
+
+<details><summary>Example Image for HNode Positioning</summary>
 
 ![An 1920x1080 image with only white pixels, except the lower 208px, which are all black](https://raw.githubusercontent.com/The-Land-of-Future/TLOF-Club/refs/heads/main/ScreenMappings/Cropped.png)
 

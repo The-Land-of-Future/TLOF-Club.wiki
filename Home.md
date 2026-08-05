@@ -9,8 +9,8 @@ There is however a Stable and Unstable Development version:
 
 # General
 In the Club there are two main operating modes:
-- Controlling the lights inside the Game (see [AudioLink Page](./AudioLink))
-- Controlling the lights from outside the Game via DMX (see [DMX Page](./DMX))
+- Controlling the lights in AudioLink mode: see [AudioLink Page](./AudioLink) or [Midi](../blob/main/MIDI/README.md)
+- Controlling the lights via DMX Info inside the playing Video/Stream (see [DMX Page](./DMX))
 
 Additionally there is also a Security system (see [Security System](./Security-System)), which is worth looking into.
 

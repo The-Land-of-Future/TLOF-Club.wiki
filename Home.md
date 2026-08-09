@@ -36,3 +36,7 @@ Each Screen is Mapped onto different Sections of the Stream. This effectively ma
 ![An 1920x1080 image, with differently Coloured Sections for each Screen in Club Neoluma](https://raw.githubusercontent.com/The-Land-of-Future/TLOF-Club/refs/heads/main/ScreenMappings/Mapped.png)
 
 </details>
+
+# Security System
+
+To learn more about the Security System, [go here](./Security-System)

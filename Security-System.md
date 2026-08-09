@@ -30,7 +30,7 @@ The 3rd Poster can only be seen inside the Club-Entrance.
 
 ### Getting a code
 To get a Code for the Club you need to apply for one inside the support discord in the "code-requests" channel: https://discord.tlof.party
-If your code-request is accepted, you will get a code for https://neoluma.tlof.party/ , where you can login with discord and manage Posters, VRChat Permissions granted by the code and the Discord-Users, who can access your Club.
+If your code-request is accepted, you will get the code for your club and access to https://neoluma.tlof.party/ , where you can login with discord and manage Posters, VRChat Permissions granted by the code and the Discord-Users, who can access your Club.
 
 Please be aware, that NO changes will automatically be reflected in the club.
 You will need to press the "Request a Club-Update with the saved information" Button, which will open up a PR in this Repository for Review.
